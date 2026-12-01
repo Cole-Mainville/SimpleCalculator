@@ -33,6 +33,8 @@
             btn_Add = new Button();
             btn_Subtract = new Button();
             lbl_Output = new Label();
+            btn_Multiply = new Button();
+            btn_Divide = new Button();
             SuspendLayout();
             // 
             // tBox_Num2
@@ -78,11 +80,33 @@
             lbl_Output.TabIndex = 4;
             lbl_Output.Text = "Enter a whole number into each input and click on the desired operation.";
             // 
+            // btn_Multiply
+            // 
+            btn_Multiply.Location = new Point(386, 12);
+            btn_Multiply.Name = "btn_Multiply";
+            btn_Multiply.Size = new Size(75, 23);
+            btn_Multiply.TabIndex = 5;
+            btn_Multiply.Text = "Multiply (*)";
+            btn_Multiply.UseVisualStyleBackColor = true;
+            btn_Multiply.Click += btn_Multiply_Click;
+            // 
+            // btn_Divide
+            // 
+            btn_Divide.Location = new Point(467, 12);
+            btn_Divide.Name = "btn_Divide";
+            btn_Divide.Size = new Size(75, 23);
+            btn_Divide.TabIndex = 6;
+            btn_Divide.Text = "Divide (/)";
+            btn_Divide.UseVisualStyleBackColor = true;
+            btn_Divide.Click += btn_Divide_Click;
+            // 
             // form_Calc
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(542, 190);
+            ClientSize = new Size(556, 190);
+            Controls.Add(btn_Divide);
+            Controls.Add(btn_Multiply);
             Controls.Add(lbl_Output);
             Controls.Add(btn_Subtract);
             Controls.Add(btn_Add);
@@ -102,5 +126,7 @@
         private Button btn_Add;
         private Button btn_Subtract;
         private Label lbl_Output;
+        private Button btn_Multiply;
+        private Button btn_Divide;
     }
 }
