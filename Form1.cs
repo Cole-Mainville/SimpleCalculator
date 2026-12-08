@@ -8,12 +8,13 @@ namespace SimpleCalculator
         public form_Calc()
         {
             InitializeComponent();
+            string path = System.IO.Path.Combine(AppContext.BaseDirectory, "Help.txt");
+            if (System.IO.File.Exists(path))
+                MessageBox.Show(System.IO.File.ReadAllText(path));
+            else
+                MessageBox.Show("Help.txt is missing.");
         }
 
-        private void Form1_Load(object sender, EventArgs e)
-        {
-
-        }
         private void btn_Add_Click(object sender, EventArgs e)
         {
             try
